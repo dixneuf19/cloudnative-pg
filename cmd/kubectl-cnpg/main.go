@@ -45,6 +45,7 @@ import (
 	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/pgbench"
 	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/promote"
 	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/psql"
+	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/tunnel"
 	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/reload"
 	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/report"
 	"github.com/cloudnative-pg/cloudnative-pg/internal/cmd/plugin/restart"
@@ -133,6 +134,7 @@ func main() {
 		snapshot.NewCmd(),
 		status.NewCmd(),
 		subscription.NewCmd(),
+		tunnel.NewCmd(),
 		versions.NewCmd(),
 	}
 
